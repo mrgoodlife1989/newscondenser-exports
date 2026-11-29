@@ -1,6 +1,13 @@
 {
   "date": "2026-11-29",
-  "topSignals": [],
+  "topSignals": [
+    {
+      "title": "Fifteenth consecutive quiet day on priority stacks — Elcogen now 27 days quiet, Topsoe 94 days.",
+      "text": "Dedicated English- and German-language searches for both priority stacks, this cycle's Tier 2 rotation round 4 (SolydEra, Mitsubishi Power — completing the current Tier 2 cycle) and sweep, the Tier 3 rotation (cycle 13, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, and broad AI-datacenter/hyperscaler (English and German), regulation, competing-power, market/financials, research/IP and scientific-paper checks all returned only recycled/already-logged background or unconfirmable items (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "url": "https://elcogen.com/category/news/",
+      "n": 1
+    }
+  ],
   "sections": [
     {
       "title": "Stack & Cell Technology",
