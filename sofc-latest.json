@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "topSignals": [
     {
-      "title": "Fifteenth consecutive quiet day on priority stacks — Elcogen now 27 days quiet, Topsoe 94 days.",
-      "text": "Dedicated English- and German-language searches for both priority stacks, this cycle's Tier 2 rotation round 4 (SolydEra, Mitsubishi Power — completing the current Tier 2 cycle) and sweep, the Tier 3 rotation (cycle 13, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, and broad AI-datacenter/hyperscaler (English and German), regulation, competing-power, market/financials, research/IP and scientific-paper checks all returned only recycled/already-logged background or unconfirmable items (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "title": "Seventeenth consecutive quiet day on priority stacks — Elcogen now 29 days quiet, Topsoe 96 days.",
+      "text": "Dedicated English- and German-language searches for both priority stacks, this cycle's Tier 2 rotation round 2 (Ceres Power, Sunfire) and sweep, a full Tier 3 rotation round (new cycle 14, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell) and two further Tier 3 sweeps, plus broad AI-datacenter/hyperscaler, regulation, competing-power, market/financials, and research/paper checks (English and German) all returned only recycled/already-logged background (see notes below). A direct-fetch check of a \"Oracle raises Bloom Energy fuel-cell commitment to nearly 3 GW\" headline confirmed it is an April 15, 2026 Microgrid Knowledge article, not a new event, and does not change the register's 2,800 MW largest-single-order benchmark. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
       "url": "https://elcogen.com/category/news/",
       "n": 1
     }
@@ -13,22 +13,22 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 27 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; results recirculated the already-logged May 2026 elcoStack E3000 G2 mass-manufacturable platform launch, the Sept 2026 Metrosert testing-expansion deal, and the China Southern Power Grid pact.",
+          "text": "Elcogen (priority): 29 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; results recirculated the already-logged elcoStack E3000 G2 platform launch, the Metrosert testing-expansion deal, and the China Southern Power Grid pact.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 94 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item found today; Topsoe's press feed remains active but non-solid-oxide (SOEC-for-PtX, e-methanol with Forestal, e-SAF with Carbon Neutral Fuels, DKK 25M grid-access funding, DKK 4.4bn PtX restructuring) in both English and German searches.",
+          "text": "Topsoe (priority): 96 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item found today; Topsoe's press feed remains active but non-solid-oxide (SOEC-for-PtX, e-methanol with Forestal, e-SAF with Carbon Neutral Fuels, DKK 25M grid-access funding) in both English and German searches.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (SolydEra, Mitsubishi Power — round 4, completing the current cycle): no new item for either; SolydEra's top headline remains its Hannover Messe 2026 PMX-platform launch (already logged) and Mitsubishi Power's remains its Takasago SOEC test-module background (non-SOFC, already logged).",
+          "text": "Today's Tier 2 dedicated rotation (Ceres Power, Sunfire — round 2): no new item for either. A recirculating \"Ceres signs European SOFC manufacturing licence\" headline was confirmed to be the already-logged, unnamed EMEA Endura-platform licensee (~200 MW/yr, flagged Nov 16/27), not a new deal. Sunfire's headlines remain its BASF Schwarzheide SOEC pilot-plant construction (already logged).",
           "url": "",
           "sources": []
         },
         {
-          "text": "Tier 2 sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 13, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell), and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) all found no new item.",
+          "text": "Tier 2 sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (new cycle 14, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell), and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) all found no new item.",
           "url": "",
           "sources": []
         }
@@ -43,7 +43,7 @@
           "sources": []
         },
         {
-          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW, New Mexico, air permit contested, Dec 7 hearing still vacated); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected); Nebius Vineland, NJ (first power block ready for customer use, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework).",
+          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW, New Mexico, air-quality permit hearing still unscheduled after the Nov 5-6 vacatur); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected); Nebius Vineland, NJ (first power block ready for customer use, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework).",
           "url": "",
           "sources": []
         },
