@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "topSignals": [
     {
-      "title": "Priority stacks remain quiet: Elcogen 39 days, Topsoe 106 days.",
-      "text": "Dedicated English- and German-language searches for both Tier 1 priority stacks, today's Tier 2 dedicated rotation (round 4, completing the current cycle: SolydEra, Mitsubishi Power) and sweep, the Tier 3 dedicated rotation (cycle 16, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, plus broad AI-datacenter/hyperscaler, Equinix/Digital Realty, regulation (FERC large-load/co-location, German EEG-Reform/Netzanschlusspaket), competing-power, market/financials and scientific-paper checks (English and German) all returned only recycled/already-logged background (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
-      "url": "https://elcogen.com/category/news/",
+      "title": "Germany's Bundestag passes the EEG-Novelle and Netzanschlusspaket (Dec 10, 2026) — the contested Redispatch-Vorbehalt curtailment clause is dropped.",
+      "text": "Two Bundestag committee votes on Dec 9 (hib 1014/2026 for the EEG reform, hib 1017/2026 for the Netzanschlusspaket) were followed by full Bundestag passage on Dec 10. Critically for behind-the-meter/islanded SOFC economics, the Redispatch-Vorbehalt clause this monitor has tracked since September (which would have exposed grid-connected self-generation in capacity-constrained areas to up to 18-20% uncompensated curtailment) was dropped entirely and replaced with direct regional feed-in caps instead (70% of nameplate capacity for solar / 280 W/m² for wind normally, dropping to 50%/245 W/m² in bottleneck regions for seven years). Small rooftop solar (≤20 kW) keeps a 20-year fixed feed-in tariff through 2030. The Bundesrat votes Dec 18, with EU Commission state-aid approval still outstanding and a Jan 1, 2027 target start date. So what for INOCEL: this resolves, favorably, a regulatory risk this monitor has carried for three months — a grid-parallel German SOFC deployment no longer faces the uncompensated-curtailment downside case that was in the Oct 17 LCOE sensitivity note; the new regional throttling caps are a milder, more predictable constraint and should replace the 18-20% curtailment figure in any German grid-parallel LCOE scenario. cleanthinking.de | Bundestag hib 1017/2026 | Bundestag hib 1014/2026",
+      "url": "https://www.cleanthinking.de/eeg-novelle-bundestag-freitag/",
       "n": 1
+    },
+    {
+      "title": "Priority stacks remain quiet: Elcogen 40 days, Topsoe 107 days — no other item cleared the bar today.",
+      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 rotation (new cycle round 1: Bloom Energy, FuelCell Energy) and sweep, the Tier 3 rotation (cycle 16, round 4, completing the full 20-company roster: Denso, Thermax) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler, Equinix/Digital Realty, competing-power, market/financials, research/IP and scientific-paper checks all returned only recycled/already-logged background. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "url": "https://elcogen.com/category/news/",
+      "n": 2
     }
   ],
   "sections": [
@@ -13,17 +19,17 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 39 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
+          "text": "Elcogen (priority): 40 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 106 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item today; press activity remains on PtX/e-fuels (e-methanol, e-SAF, Maersk Training safety partnership), not solid-oxide hardware.",
+          "text": "Topsoe (priority): 107 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item today; press activity remains on PtX/e-fuels (e-methanol, e-SAF), not solid-oxide hardware.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (SolydEra, Mitsubishi Power — round 4, completing the current 8-company cycle), the Tier 2 sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 16, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) all returned only recirculating background (SolydEra's Hannover Messe PMX platform and DynElectro 1 MW electrolyser partnership, Mitsubishi Power's 2024-vintage SOEC test-module results, the already-logged Doosan/Reverion $76.7–78M stack supply agreement, Weichai's CE-certification ceremony and a dateless 2023 \"92.55% cogeneration efficiency\" press item recirculating from Chinese trade outlets, Shell's 2024/2025-vintage Ceres SOEC demonstrator and Fraunhofer IKTS/AVL power-to-liquids work) — no other new item for any company. The Weichai 2023 cogeneration-efficiency claim is old recirculating vendor material, not a dated new finding, and was not adopted as a register update.",
+          "text": "Today's Tier 2 dedicated rotation (new cycle round 1: Bloom Energy, FuelCell Energy) and sweep, the Tier 3 dedicated rotation (cycle 16, round 4, completing the full 20-company roster: Denso, Thermax) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant; Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC) found only recirculating background (Bloom's Fremont 2 GW/yr ramp and 800V DC-architecture report, both already logged; FuelCell Energy's Dec 17 earnings date and already-logged Fit Energy deal; the already-logged Doosan/Reverion $76.7-78M stack agreement; Denso's dateless NEDO/hydrogen-strategy material; Thermax's 2024-vintage Ceres SOEC technology-licensing announcement) — no other new item for any company. A Chinese-language recirculation of the Dec 1 \"SOFC cost-projection\" story (10jqka.com.cn, same $2,000/kW-by-2028 and 50 MW/90-day deployment-speed figures already logged Dec 10) named several Chinese SOFC-adjacent component suppliers (振华股份, 春晖智控, 京泉华, 德昌电机, 宁波精达) — these are supply-chain/component plays on the SOFC theme, not SOFC/SOEC system makers themselves, and are not added to the Tier 3 watch list.",
           "url": "",
           "sources": []
         }
@@ -76,11 +82,21 @@
           "text": "Petra Power — pre-commercial, no named customer: US, DoD-funded SOFC developer explicitly positioning for data-center power.",
           "url": "",
           "sources": []
-        },
+        }
+      ]
+    },
+    {
+      "title": "Regulations & Policy",
+      "items": [
         {
-          "text": "Digest generated: 2026-12-11 | Sources: WebSearch dedicated queries (English and German, standard mode) for Elcogen and Topsoe (Tier 1, daily); SolydEra and Mitsubishi Power (Tier 2 dedicated rotation, round 4, completing the current 8-company cycle); Tier 2 sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra); Plansee/Huatsing Power/Ningbo SOFCMAN (combined query), Chaozhou Three-Circle/CCTC, Delta Electronics, and Shell (Tier 3 rotation, cycle 16, round 3, each searched individually or in small combined queries) plus two Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai); broad AI-datacenter/hyperscaler queries (English and German) plus a dedicated Equinix/Digital Realty fuel-cell sweep found no new order/PPA/pilot; a dedicated Starbase/TCEQ follow-up found only the already-reported late-November resumption of Texas data-center air permitting (3 of 8 Starbase permits issued, 52 pending), no new ruling; a regulation sweep (FERC large-load interconnection/co-location rulemaking docket RM26-4, German EEG-Reform/Netzanschlusspaket) found only already-logged background, with a direct-fetch check of a Bundesrat PDF confirming it restates the already-known Sept 25, 2026 Stellungnahme, not a new development; a competing-power sweep (SMR/nuclear/gas-turbine/battery for AI data centers) found only recirculating background (Meta/Oklo-TerraPower-Vistra nuclear deal, One Nuclear's 2.88 GW Louisiana deal), no new SOFC-relevant item; a market/financials check (Bloom Energy/FuelCell Energy/Ceres Power stock moves, earnings) found only recirculating background tied to already-logged catalysts and the already-logged Dec 17 FuelCell Energy earnings date, no new dated item; a research/IP and scientific-paper sweep (\"SOFC system\" 2026, system-level/LCOE/degradation studies, Journal of Power Sources/Applied Energy/ScienceDirect/Google Scholar) found no new dated item within the 7-day lookback; a Weichai efficiency search surfaced a 2023 \"92.55% cogeneration efficiency\" trade-press claim, confirmed via multiple recirculating 2023 sources to be old material, not adopted as a register update; prior monitor entries and SOFC_Benchmark_Records.md cross-checked to avoid duplication",
-          "url": "",
-          "sources": []
+          "text": "Germany — EEG-Novelle / Netzanschlusspaket passed by the Bundestag (Dec 10, 2026): see Top Signal #1 for the full account. Net effect for SOFC: the behind-the-meter/islanded case remains unaffected (no grid export, no curtailment exposure either way); the grid-parallel case now faces regional feed-in throttling instead of the previously drafted uncompensated-curtailment risk — a milder, more quantifiable constraint. Still outstanding: EU Commission state-aid approval and the Dec 18, 2026 Bundesrat vote. Bundestag hib 1017/2026",
+          "url": "https://www.bundestag.de/1244220",
+          "sources": [
+            {
+              "title": "Bundestag hib 1017/2026",
+              "url": "https://www.bundestag.de/1244220"
+            }
+          ]
         }
       ]
     }
