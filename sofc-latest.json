@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "topSignals": [
     {
-      "title": "Priority stacks remain quiet: Elcogen 42 days, Topsoe 109 days — a comprehensively quiet day, nothing cleared the bar.",
-      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 dedicated rotation (round 3 of the current cycle: SolydEra, Mitsubishi Power) and sweep, the Tier 3 dedicated rotation (cycle 17, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Plansee) and two further Tier 3 sweeps, plus broad AI-datacenter/hyperscaler, Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, regulation, competing-power, market/financials, research/IP and scientific-paper checks (English and German) all returned only recycled/already-logged background (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
-      "url": "https://elcogen.com/category/news/",
+      "title": "FERC's six-ISO large-load compliance filings surface with concrete comment-deadline schedule, resolving the 20+ day \"SPP show-cause answer\" tracking gap.",
+      "text": "A Dec 2, 2026 Foley & Lardner tracker (cross-checked against the underlying dockets) confirms that PJM, MISO, CAISO, NYISO, SPP and ISO-NE — plus numerous transmission owners (SunZia, Southern California Edison, PG&E, SDG&E, LS Power, New York Transco) — all filed compliance tariffs in response to FERC's June 18, 2026 show-cause orders on large-load/data-center interconnection rules. These are proposed tariffs, not final rules; FERC has not yet acted. Comment deadlines run Dec 4 (ISO-NE, pending extension to Jan 14, 2027) through Dec 7 (PJM, MISO, NYISO, several CAISO TOs), Dec 9–10 (SPP, with extensions to Dec 21/Jan 15, 2027), Dec 14 (NYISO), Dec 16 (MISO, CAISO, SCE, PG&E, SDG&E) and Jan 15, 2027 (PJM's two remaining dockets). Separately, comments on NERC's large-load reliability-standards petition (Docket RD27-3) are due Dec 17, 2026, and Vistra/Exelon have petitioned the Third Circuit (Oct 2026) to review PJM's co-location orders. So what for INOCEL: this is the clearest sign yet that US grid operators are moving — however slowly — toward formal large-load interconnection tariffs; the shape of PJM's and MISO's final rules (expected after the Dec–Jan comment windows close) will materially affect how fast behind-the-meter/islanded SOFC deployments can bypass queue delays, a key SOFC value proposition versus grid-tied alternatives. Foley & Lardner",
+      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/",
       "n": 1
+    },
+    {
+      "title": "Priority stacks remain quiet: Elcogen 43 days, Topsoe 110 days — another comprehensively quiet day on stack/cell technology.",
+      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 dedicated rotation (round 4, completing the current 8-company cycle: Kyocera, Aisin) and sweep, the Tier 3 dedicated rotation (cycle 17, round 3: Fraunhofer IKTS/Kerafol, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, plus broad AI-datacenter/hyperscaler, Equinix/Digital Realty, competing-power, market/financials, research/IP and scientific-paper checks (English and German) all returned only recycled/already-logged background (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "url": "https://elcogen.com/category/news/",
+      "n": 2
     }
   ],
   "sections": [
@@ -13,17 +19,17 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 42 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
+          "text": "Elcogen (priority): 43 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources. Recirculating results remain the elcoStack E3000 G2 launch, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 109 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item today; a direct-fetch-style check of a \"de-risks SOEC electrolyzers through insurance partnership with New Energy Risk\" item recirculating in search results confirmed it is 2025-vintage (originally Jan 2025), not new; press activity otherwise remains on PtX/e-fuels and 2026 financial-outlook updates (both already logged), not new solid-oxide hardware.",
+          "text": "Topsoe (priority): 110 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item today; press activity remains on PtX/e-fuels and SOEC electrolyzer coverage (all already logged), not new solid-oxide hardware.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (SolydEra, Mitsubishi Power — round 3 of the current cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 17, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Plansee) and two further Tier 3 sweeps (Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC/Fraunhofer IKTS-Kerafol; Delta Electronics/Shell/Denso/Thermax) all returned only recirculating background (SolydEra's Hannover Messe PMX platform; Mitsubishi Power's 2024-vintage SOEC test-module results at Takasago; Nexceris's already-logged $60M SOEC scale-up deal; Weichai's Ceres manufacturing-licence and Southeast Asia microgrid coverage; Delta Electronics' Centrica off-grid partnership and a Sept 2026-vintage MODEC/Eld Energy maritime FPSO SOFC collaboration — offshore/maritime, not a data-center item, and outside the 7-day lookback) — no new item for any company. A recirculating \"DynElectro 25,000-hour SOEC stack test, 0.05%/1000h degradation\" claim surfaced again in search results with no new dateline found; it remains unconfirmed and is not adopted as a register update, consistent with prior entries.",
+          "text": "Today's Tier 2 dedicated rotation (Kyocera, Aisin — round 4, completing the current cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 17, round 3: Fraunhofer IKTS/Kerafol, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps (Reverion/Convion/Hexis/SK ecoplant; OxEon Energy/Nexceris/Weichai) all returned only recirculating background (Kyocera's dateless April 2026 SOFC marketing post; Fraunhofer IKTS's already-logged June 2026 electrolysis-platform prize; Delta Electronics' already-logged MODEC/Eld Energy maritime FPSO SOFC collaboration, outside the data-center/benchmark scope; the already-logged Doosan/Reverion $76.7–78M stack supply agreement and Reverion's €2bn pipeline/74.2% efficiency claim; the already-logged Ceres/Weichai manufacturing-licence and Nexceris's $60M SOEC scale-up deal) — no new item for any company.",
           "url": "",
           "sources": []
         }
@@ -38,7 +44,7 @@
           "sources": []
         },
         {
-          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase, TX (4.3 GW filed in a TCEQ air permit; 3 of 8 Starbase-linked permits issued as of late Nov, 52 pending; permit-stage/unconfirmed).",
+          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase, TX (4.3 GW filed in a TCEQ air permit; permit-stage/unconfirmed).",
           "url": "",
           "sources": []
         },
@@ -63,7 +69,7 @@
           "sources": []
         },
         {
-          "text": "Ceres Power's SOFC licensees active on data-center positioning (Doosan, Delta Electronics, Weichai) — licensing-stage overall; Delta Electronics remains the most advanced with a named Asia-Pacific customer (The Great Taipei Gas Corp, 55 kW order), a 2026-trial/2027-shipment/2028-scale production ramp, and a disclosed European push via the Centrica partnership targeting UK/EU data centers and energy-intensive industry on an off-grid basis. Doosan and Weichai remain licensing-stage with no named data-center site disclosed.",
+          "text": "Ceres Power's SOFC licensees active on data-center positioning (Doosan, Delta Electronics, Weichai) — licensing-stage overall; Delta Electronics remains the most advanced with a named Asia-Pacific customer (The Great Taipei Gas Corp, 55 kW order) and a disclosed European push via the Centrica partnership targeting UK/EU data centers on an off-grid basis. Doosan and Weichai remain licensing-stage with no named data-center site disclosed.",
           "url": "",
           "sources": []
         },
