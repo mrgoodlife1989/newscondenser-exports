@@ -1,17 +1,11 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "topSignals": [
     {
-      "title": "FERC's six-ISO large-load compliance filings surface with concrete comment-deadline schedule, resolving the 20+ day \"SPP show-cause answer\" tracking gap.",
-      "text": "A Dec 2, 2026 Foley & Lardner tracker (cross-checked against the underlying dockets) confirms that PJM, MISO, CAISO, NYISO, SPP and ISO-NE — plus numerous transmission owners (SunZia, Southern California Edison, PG&E, SDG&E, LS Power, New York Transco) — all filed compliance tariffs in response to FERC's June 18, 2026 show-cause orders on large-load/data-center interconnection rules. These are proposed tariffs, not final rules; FERC has not yet acted. Comment deadlines run Dec 4 (ISO-NE, pending extension to Jan 14, 2027) through Dec 7 (PJM, MISO, NYISO, several CAISO TOs), Dec 9–10 (SPP, with extensions to Dec 21/Jan 15, 2027), Dec 14 (NYISO), Dec 16 (MISO, CAISO, SCE, PG&E, SDG&E) and Jan 15, 2027 (PJM's two remaining dockets). Separately, comments on NERC's large-load reliability-standards petition (Docket RD27-3) are due Dec 17, 2026, and Vistra/Exelon have petitioned the Third Circuit (Oct 2026) to review PJM's co-location orders. So what for INOCEL: this is the clearest sign yet that US grid operators are moving — however slowly — toward formal large-load interconnection tariffs; the shape of PJM's and MISO's final rules (expected after the Dec–Jan comment windows close) will materially affect how fast behind-the-meter/islanded SOFC deployments can bypass queue delays, a key SOFC value proposition versus grid-tied alternatives. Foley & Lardner",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/",
+      "title": "Twentieth consecutive quiet day for competitive benchmarks.",
+      "text": "Elcogen (44 days) and Topsoe (111 days) remain without any disclosed update; today's full Tier 2 dedicated rotation (Bloom Energy, FuelCell Energy), Tier 2 sweep, Tier 3 dedicated rotation (Denso, Thermax — completing cycle 17's full 20-company roster), two further Tier 3 sweeps, and the AI-datacenter, regulation, competing-power, market/financials, research/IP, and scientific-paper sweeps all returned only recirculating background already on file. No competitor KPI beat or neared (within ~5%) any row in SOFC_Benchmark_Records.md.",
+      "url": "",
       "n": 1
-    },
-    {
-      "title": "Priority stacks remain quiet: Elcogen 43 days, Topsoe 110 days — another comprehensively quiet day on stack/cell technology.",
-      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 dedicated rotation (round 4, completing the current 8-company cycle: Kyocera, Aisin) and sweep, the Tier 3 dedicated rotation (cycle 17, round 3: Fraunhofer IKTS/Kerafol, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, plus broad AI-datacenter/hyperscaler, Equinix/Digital Realty, competing-power, market/financials, research/IP and scientific-paper checks (English and German) all returned only recycled/already-logged background (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
-      "url": "https://elcogen.com/category/news/",
-      "n": 2
     }
   ],
   "sections": [
@@ -19,17 +13,12 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 43 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources. Recirculating results remain the elcoStack E3000 G2 launch, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
+          "text": "Elcogen* — no new item today, status unchanged, 44 days quiet.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 110 days quiet on SOFC/SOEC specifically (since the Aug 27 H1 2026 results/SOEC pathway reset). No new item today; press activity remains on PtX/e-fuels and SOEC electrolyzer coverage (all already logged), not new solid-oxide hardware.",
-          "url": "",
-          "sources": []
-        },
-        {
-          "text": "Today's Tier 2 dedicated rotation (Kyocera, Aisin — round 4, completing the current cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 17, round 3: Fraunhofer IKTS/Kerafol, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps (Reverion/Convion/Hexis/SK ecoplant; OxEon Energy/Nexceris/Weichai) all returned only recirculating background (Kyocera's dateless April 2026 SOFC marketing post; Fraunhofer IKTS's already-logged June 2026 electrolysis-platform prize; Delta Electronics' already-logged MODEC/Eld Energy maritime FPSO SOFC collaboration, outside the data-center/benchmark scope; the already-logged Doosan/Reverion $76.7–78M stack supply agreement and Reverion's €2bn pipeline/74.2% efficiency claim; the already-logged Ceres/Weichai manufacturing-licence and Nexceris's $60M SOEC scale-up deal) — no new item for any company.",
+          "text": "Topsoe* — no new item today, status unchanged, 111 days quiet.",
           "url": "",
           "sources": []
         }
