@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "topSignals": [
     {
-      "title": "Twentieth consecutive quiet day for competitive benchmarks.",
-      "text": "Elcogen (44 days) and Topsoe (111 days) remain without any disclosed update; today's full Tier 2 dedicated rotation (Bloom Energy, FuelCell Energy), Tier 2 sweep, Tier 3 dedicated rotation (Denso, Thermax — completing cycle 17's full 20-company roster), two further Tier 3 sweeps, and the AI-datacenter, regulation, competing-power, market/financials, research/IP, and scientific-paper sweeps all returned only recirculating background already on file. No competitor KPI beat or neared (within ~5%) any row in SOFC_Benchmark_Records.md.",
+      "title": "Twenty-first consecutive quiet day for competitive benchmarks.",
+      "text": "Elcogen (45 days) and Topsoe (112 days) remain without any disclosed update; today's Tier 2 dedicated rotation (round 2 of the current cycle: Ceres Power, Sunfire) and sweep, the Tier 3 dedicated rotation (new cycle 18, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell) and two further Tier 3 sweeps, plus the AI-datacenter, Equinix/Digital Realty, regulation, competing-power, market/financials, research/IP and scientific-paper sweeps all returned only recirculating background already on file. No competitor KPI beat or neared (within ~5%) any row in SOFC_Benchmark_Records.md.",
       "url": "",
       "n": 1
     }
@@ -13,12 +13,12 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen* — no new item today, status unchanged, 44 days quiet.",
+          "text": "Elcogen* — no new item today, status unchanged, 45 days quiet.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe* — no new item today, status unchanged, 111 days quiet.",
+          "text": "Topsoe* — no new item today, status unchanged, 112 days quiet.",
           "url": "",
           "sources": []
         }
@@ -38,7 +38,7 @@
           "sources": []
         },
         {
-          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline / pre-commercial: DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT); ~380 MW Fit Energy supply agreement for data-center clean power; no named deployed data-center site yet. Q4/FY2026 results conference call due Dec 17, 2026.",
+          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline / pre-commercial: DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT); ~380 MW Fit Energy supply agreement and 450 MW SDCL collaboration for data-center clean power; no named deployed data-center site yet. Q4/FY2026 results conference call due later today, Dec 17, 2026.",
           "url": "",
           "sources": []
         },
