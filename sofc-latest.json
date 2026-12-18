@@ -1,11 +1,23 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "topSignals": [
     {
-      "title": "Twenty-first consecutive quiet day for competitive benchmarks.",
-      "text": "Elcogen (45 days) and Topsoe (112 days) remain without any disclosed update; today's Tier 2 dedicated rotation (round 2 of the current cycle: Ceres Power, Sunfire) and sweep, the Tier 3 dedicated rotation (new cycle 18, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell) and two further Tier 3 sweeps, plus the AI-datacenter, Equinix/Digital Realty, regulation, competing-power, market/financials, research/IP and scientific-paper sweeps all returned only recirculating background already on file. No competitor KPI beat or neared (within ~5%) any row in SOFC_Benchmark_Records.md.",
-      "url": "",
+      "title": "FuelCell Energy reports Q4/FY2026 results: new 75 MW Texas data-center reservation, $2.85B \"Awarded Capacity Backlog\" disclosed, Torrington hits 100 MW/yr production rate.",
+      "text": "FuelCell Energy's fiscal Q4/FY2026 results (quarter and year ended October 31, 2026, released Dec 17, 2026) show FY2026 revenue of $151.8M (down ~4% YoY) and a full-year net loss of $(196.9)M, with $719.1M total cash on hand. Beyond the existing $1.18B Committed Backlog, the company for the first time disclosed a $2.85B \"Awarded Capacity Backlog\" (not yet under definitive agreement) — product ($1.29B) plus service ($1.57B) — bringing total disclosed pipeline to $4.03B. Signed after quarter-close: a Capacity Reservation Agreement with an unnamed major data-center operator for a planned 75 MW Texas project (six 12.5 MW FuelCell Energy Blocks), backed by an upfront reservation payment. The Fit Energy CEPA's first 8.75 MW (of a 30 MW Phase 0, up to 380 MW total) has been delivered, and the Torrington, CT plant reached an annualized production rate of 100 MW in December 2026. Q1 FY2027 guidance: revenue $20–24M, Adjusted EBITDA $(24)M to $(21)M. SEC 8-K exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000886128/000110465926138076/fcel-ex99d1.htm",
       "n": 1
+    },
+    {
+      "title": "Starbase City Commission approves tax incentives for SpaceX's \"Project Starmind\" AI power/compute complex; the 4.3 GW Bloom Energy fuel-cell air permit itself remains under review.",
+      "text": "On Dec 9, 2026 the Starbase, TX City Commission approved a Chapter 312 property-tax abatement and Chapter 380 economic-development agreement for SpaceX's Starbase supercompute/power project (named \"Project Starmind\" in coverage), with SpaceX committing at least $5B in capital investment. The site's ~750 MW natural-gas-turbine phase already has a TCEQ air permit (approved November 2026); the separate, much larger 4.3 GW / 13,000+-module Bloom Energy solid-oxide fuel-cell installation — first reported Dec 1, 2026 — has its own air-permit application (filed Nov 13, 2026) still under review, unconfirmed by either SpaceX or Bloom Energy. This is a local-incentive milestone for the project, not a fuel-cell permit decision. Construction Review Online",
+      "url": "https://constructionreviewonline.com/starbase-approves-tax-incentives-for-spacexs-24-billion-ai-supercomputing-and-power-complex/",
+      "n": 2
+    },
+    {
+      "title": "Twenty-second consecutive quiet day for Elcogen (46 days) and Topsoe (113 days).",
+      "text": "No disclosed SOFC/SOEC-specific news from either Tier 1 priority stack maker today; today's dedicated searches, the Tier 2 rotation (Kyocera, Aisin) and sweep, the Tier 3 rotation (cycle 18, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and two further Tier 3 sweeps, plus AI-datacenter, regulation, competing-power and market/financials sweeps, returned only recirculating background already on file. No competitor KPI beat or neared (within ~5%) any row in SOFC_Benchmark_Records.md.",
+      "url": "",
+      "n": 3
     }
   ],
   "sections": [
@@ -13,12 +25,12 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen* — no new item today, status unchanged, 45 days quiet.",
+          "text": "Elcogen* — no new item today, status unchanged, 46 days quiet.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe* — no new item today, status unchanged, 112 days quiet.",
+          "text": "Topsoe* — no new item today, status unchanged, 113 days quiet.",
           "url": "",
           "sources": []
         }
@@ -28,17 +40,22 @@
       "title": "AI Data Center Deployments",
       "items": [
         {
+          "text": "FuelCell Energy signs a new 75 MW Texas data-center Capacity Reservation Agreement with an unnamed major operator (six 12.5 MW units, upfront reservation payment), disclosed in its Dec 17, 2026 Q4/FY2026 results — see Top Signals. SpaceX/Bloom Energy's Starbase, TX project (\"Project Starmind\")* received local tax-incentive approval (Dec 9, 2026) while its 4.3 GW fuel-cell-specific air permit remains under review (filed Nov 13, 2026) — see Top Signals. No other new SOFC order, PPA, pilot, or on-site installation found today; a dedicated Equinix/Digital Realty check and broader English/German sweeps surfaced only recirculating background already logged in this monitor (Oracle/Project Jupiter ~2.45–2.8 GW confirmed / 4.3 GW unconfirmed filing; NTT DATA/Bloom Energy 900 MW; AEP/Google Cheyenne, WY 702 MW; Equinix's 100+ MW Bloom fleet; Nebius Vineland, NJ first power block; Brookfield's $25B framework).",
+          "url": "",
+          "sources": []
+        },
+        {
           "text": "Competitor roster: SOFC systems for data centers",
           "url": "",
           "sources": []
         },
         {
-          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase, TX (4.3 GW filed in a TCEQ air permit; permit-stage/unconfirmed).",
+          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW confirmed, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase/\"Project Starmind,\" TX (4.3 GW filed in a TCEQ air permit; local tax incentives for the project approved Dec 9, 2026, but the fuel-cell air permit itself remains under review — still permit-stage/unconfirmed as a commercial order).",
           "url": "",
           "sources": []
         },
         {
-          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline / pre-commercial: DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT); ~380 MW Fit Energy supply agreement and 450 MW SDCL collaboration for data-center clean power; no named deployed data-center site yet. Q4/FY2026 results conference call due later today, Dec 17, 2026.",
+          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, now with a first named-scale data-center reservation: new 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (first 8.75 MW of 30 MW Phase 0 delivered) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production; still no named deployed (operating) data-center site.",
           "url": "",
           "sources": []
         },
@@ -58,7 +75,7 @@
           "sources": []
         },
         {
-          "text": "Ceres Power's SOFC licensees active on data-center positioning (Doosan, Delta Electronics, Weichai) — licensing-stage overall; Delta Electronics remains the most advanced with a named Asia-Pacific customer (The Great Taipei Gas Corp, 55 kW order) and a disclosed European push via the Centrica partnership targeting UK/EU data centers on an off-grid basis. Doosan and Weichai remain licensing-stage with no named data-center site disclosed.",
+          "text": "Ceres Power's SOFC licensees active on data-center positioning (Doosan, Delta Electronics, Weichai) — licensing-stage overall; Delta Electronics remains the most advanced with a named Asia-Pacific customer (The Great Taipei Gas Corp, 55 kW order) and a disclosed European push via the Centrica partnership targeting UK/EU data centers off-grid. Doosan and Weichai remain licensing-stage with no named data-center site disclosed.",
           "url": "",
           "sources": []
         },
