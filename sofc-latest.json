@@ -1,17 +1,11 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "topSignals": [
     {
-      "title": "Topsoe breaks a 115-day silence: puts Herning SOEC-factory hibernation on hold and moves to enter the SOFC fuel-cell market.",
-      "text": "In company announcement no. 13/2026 (Dec 14, 2026, with follow-up coverage updated Dec 16), Topsoe confirmed that further stack testing at its Herning, Denmark solid-oxide plant — inaugurated October 2025 as Europe's largest SOEC factory and slated for Q1 2027 hibernation under the May 2026 \"SOEC commercialization pathway adjustment\" — showed the platform performs competitively as a fuel cell, with low degradation and strong power density per stack module. Topsoe is now \"assessing fuel-cell market entry with partners,\" citing supportive market signals, while saying it remains committed to the core elements of its revised Solid Oxide strategy. No capacity, investment, or timeline figures were disclosed. This is Topsoe's first SOFC/SOEC-specific news since the Aug 27, 2026 H1 results (113 days quiet as of yesterday's digest) and was missed by this monitor's Dec 15–18 dedicated checks; it is adopted today on re-discovery. If Topsoe follows through, it would become a second Tier-1 stack maker with a credible SOFC manufacturing base (500 MW/yr design capacity at Herning) — a material new entrant for INOCEL's competitive map, not yet a cost or efficiency KPI. So what for INOCEL: a well-funded electrolyser major repurposing an idle 500 MW/yr factory toward SOFC would be a faster, lower-capex route to scale than building greenfield SOFC capacity, and is worth tracking closely for partner announcements and any disclosed stack-level efficiency/degradation figures that could move the LCOE benchmark register. energynews.pro | Indian Chemical News",
-      "url": "https://energynews.pro/en/topsoe-suspends-plan-to-mothball-its-herning-electrolyser-factory",
+      "title": "FuelCell Energy withdraws its FY2027 profitability target as new CFO cites permitting and project-development delays; shares dip on the disclosure.",
+      "text": "In Dec 17, 2026 Q4/FY2026 earnings-call commentary (re-surfaced in follow-up coverage Dec 19), newly appointed CFO Matthew Latino said the company is \"not reaffirming\" its prior target of positive adjusted EBITDA by Q4 FY2027, citing longer-than-expected permitting, approval, and data-center development timelines that are slowing the conversion of pipeline opportunities into signed revenue; an updated profitability roadmap is promised on the Q1 FY2027 call. This sits alongside the already-logged Q4 figures (revenue $52.7M, down ~4% YoY; net loss $48M, up from $29.3M; adjusted EBITDA loss $39M, up from $17.7M) and new Q1 FY2027 guidance (revenue $20–24M; adjusted EBITDA loss $21–24M) — the guidance withdrawal itself had not been captured in this monitor's Dec 17–19 entries. So what for INOCEL: a leading SOFC/data-center competitor explicitly blaming permitting and project-development lead times — not stack technology or cost — for a slower-than-planned ramp corroborates deployment-timeline risk (rather than stack cost) as a binding constraint on near-term fuel-cell-for-data-center economics; worth cross-checking against INOCEL's own project-pipeline timing assumptions in the LCOE model. Stocktwits | FuelCell Energy Q4/FY2026 release",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fcel-stock-drops-after-cfo-declines-to-reaffirm-fiscal-2027-target-for-positive-adjusted-ebitda/cNdc8jfRa2r",
       "n": 1
-    },
-    {
-      "title": "Bloom Energy reportedly plans a three-stage Fremont expansion toward ~5 GW/yr capacity; Q3 2026 financials and customer list recapped — but the expansion figure is unconfirmed and flagged for a data-quality issue in its only source.",
-      "text": "An industrialinfo.com report (Dec 15, 2026) describes three ~$250M capacity projects at Bloom's Fremont, CA plant, said to lift capacity from \"about 1 GW\" to \"about 5 GW,\" with stage 1 finishing ~March 2027 and stages 2–3 starting March 2027/2028. The same article recaps already-known customers (Equinix, Oracle, Ferrari, JSR Micro, Owens Corning, Illumina, W.K. Kellogg, Morgan Stanley, SoftBank; \"over 1,200 installations\") and Q3 2026 financials (~$250M net profit on ~$1.2B revenue vs. a $23M loss a year earlier; FY2026 guidance $4.4–4.6B, consistent with the already-logged Oct 26–27 earnings window). Flagged, not adopted: the article's own stock-price figures are internally inconsistent (current price given as both \"$183\" and \"$1813\"), and the \"1 GW to 5 GW\" framing does not reconcile with this register's confirmed 2,000 MW/yr Fremont figure (Q2 2026 earnings call) — this may be a separate expansion stage, a baseline/labeling error, or simply unreliable reporting. No other outlet was found corroborating a 5 GW/yr target. Not entered in SOFC_Benchmark_Records.md pending independent confirmation. So what for INOCEL: if real, a 5 GW/yr single-site run rate would be a further step down the manufacturing-cost curve and widen Bloom's capex lead; treat as a watch item, not a modeling input, until confirmed by a second source or Bloom's own disclosures. IIR Energy",
-      "url": "https://www.industrialinfo.com/iirenergy/industry-news/article/speed-to-power-accelerates-bloom-energys-business--365557",
-      "n": 2
     }
   ],
   "sections": [
@@ -19,17 +13,12 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen* — no new item today, status unchanged, 47 days quiet.",
+          "text": "Elcogen* — no new item today, status unchanged, 48 days quiet.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe* — breaks its quiet streak today; see Top Signal #1 (Herning hibernation-on-hold / SOFC market-entry assessment).",
-          "url": "",
-          "sources": []
-        },
-        {
-          "text": "Bloom Energy* — see Top Signal #2 (reported, unconfirmed Fremont capacity-expansion plan; Q3 2026 financials recapped, not new).",
+          "text": "Topsoe* — no new item since yesterday's Herning hibernation-on-hold/SOFC-market-entry story; status unchanged, 1 day quiet.",
           "url": "",
           "sources": []
         }
@@ -44,12 +33,12 @@
           "sources": []
         },
         {
-          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW confirmed, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected, 10-year partnership); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase/\"Project Starmind,\" TX (4.3 GW filed in a TCEQ air permit; local tax incentives approved Dec 9, 2026, fuel-cell air permit still under review).",
+          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW confirmed, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected, 10-year partnership); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase/\"Project Starmind,\" TX (4.3 GW filed in a TCEQ air permit; local tax incentives approved Dec 9, 2026; a separate ~748 MW gas-plant TCEQ registration now active; fuel-cell air permit still under review).",
           "url": "",
           "sources": []
         },
         {
-          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, with a first named-scale data-center reservation: 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (first 8.75 MW of 30 MW Phase 0 delivered) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production; still no named deployed (operating) data-center site.",
+          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, with a first named-scale data-center reservation: 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury/Connecticut, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (8.75 MW of a 30 MW Phase 0 delivered, up to 350 MW more contemplated) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production (Dec 2026), 500 MW/yr target maintained for June 2028; still no named deployed (operating) data-center site; new FY2027 profitability target withdrawn (see Top Signal).",
           "url": "",
           "sources": []
         },
