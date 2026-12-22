@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "topSignals": [
     {
-      "title": "Germany's Bundesrat approves the EEG-Novelle and Netzanschlusspaket (Dec 18, 2026) outright, without calling the Vermittlungsausschuss (mediation committee) — the regulatory thread this monitor has tracked since September is now resolved.",
-      "text": "The Bundesrat confirmed, per a direct-fetch of zfk.de's Dec 18 report (cross-checked against pv-magazine's \"German Bundesrat approves 2027 renewables law and grid package\" headline), that it approved both laws as passed by the Bundestag on Dec 10, despite accompanying criticism from the states; the bills now go to the Federal President for signature and publication in the Bundesgesetzblatt, targeting Jan 1, 2027 entry into force for the bulk of the EEG 2027. Transmission operators must now set principles for prioritizing grid-connection requests and may reserve capacity for sufficiently concrete projects; distribution operators apply the same principles where capacity is demonstrably scarce; the law sets no blanket priority for industry; and connections at overloaded substations face restrictions under the new regional feed-in-cap regime (70% of nameplate capacity normally, 50% in bottleneck regions for seven years) that replaced the dropped Redispatch-Vorbehalt curtailment clause. One EU-approval gap remains live: the European Commission has not yet cleared the EEG's state-aid elements, the current approval expires Dec 31, 2026, and until clearance the new support rules cannot be applied — BDEW has warned this could leave new small PV systems (<75 kW) receiving a zero payment in the interim, with retroactive correction unclear. So what for INOCEL: this finalizes, favorably, the German regulatory backdrop this monitor has carried as an open risk since mid-September — a behind-the-meter/islanded SOFC deployment is unaffected either way (no grid export, no curtailment exposure), while a grid-parallel deployment now faces a quantifiable, milder regional feed-in-cap regime instead of the previously drafted uncompensated-curtailment downside case; this can now be treated as settled in German LCOE sensitivity bands rather than a pending risk, subject only to the outstanding (and procedurally separate) EU state-aid timing. zfk.de | pv magazine",
-      "url": "https://www.zfk.de/deutschland/bundesrat-eeg-netzanschlusspaket-energiegesetze-eu-genehmigung",
+      "title": "FuelCell Energy's Dec 17 Q4/FY2026 release yields further detail not previously captured here: $4.03B total backlog ($2.85B of it \"awarded capacity\"), $719.1M cash on hand, and a stated sales-proposal pipeline above 15 GW — alongside the FY2027 adjusted-EBITDA guidance withdrawal already logged Dec 20.",
+      "text": "A direct-fetch follow-up on the Dec 17, 2026 release shows GAAP net loss to common stockholders of $49.2M (adjusted net loss $46.8M), adjusted EPS loss of $0.58 vs. a $(0.28) consensus (an 87% miss), gross loss of $26.4M, committed backlog of $1.18B, and shares down 6.54% on the day. So what for INOCEL: the scale gap between \"awarded capacity backlog\" ($2.85B / implicitly hundreds of MW) and actual installed/operating capacity remains the central data point for calibrating how much of FuelCell Energy's pipeline becomes real, cash-generating MW on INOCEL's own commercialization-timeline assumptions — a >15 GW sales-proposal figure against a 100 MW/yr (Torrington) production rate is a very wide funnel. Stocktwits | finviz/Earnings Whispers",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fcel-stock-drops-after-cfo-declines-to-reaffirm-fiscal-2027-target-for-positive-adjusted-ebitda/cNdc8jfRa2r",
       "n": 1
     },
     {
-      "title": "Priority stacks remain quiet: Elcogen 49 days, Topsoe 2 days — a comprehensively quiet day otherwise.",
-      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 dedicated rotation (round 2 of the current cycle: Ceres Power, Sunfire) and sweep, the Tier 3 dedicated rotation (new cycle 19, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, competing-power, market/financials, and research/IP and scientific-paper checks all returned only recirculating/already-logged background (see notes below). Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "title": "A comprehensively quiet day: Elcogen 50 days quiet, Topsoe 3 days quiet, and no new item anywhere else in today's sweep.",
+      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 dedicated rotation (round 3: Kyocera, Aisin) and sweep, the Tier 3 dedicated rotation (cycle 19, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, competing-power, market/financials, and research/IP and scientific-paper checks all returned only recirculating or already-logged background. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
       "url": "https://elcogen.com/category/news/",
       "n": 2
     }
@@ -19,17 +19,17 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 49 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
+          "text": "Elcogen (priority): 50 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the EU Innovation Fund financing, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 2 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026). No new item today; press activity otherwise remains on PtX/e-fuels and 2026 financial-outlook coverage, already logged.",
+          "text": "Topsoe (priority): 3 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, Dec 14, 2026). A Dec 16, 2026 Indian Chemical News recap (direct-fetch confirmed) restates the same announcement — \"hibernation plan on hold,\" stack tests showing \"highly competitive\" fuel-cell performance with \"low degradation and leading power density,\" factory ramping \"toward commercial-scale capacity\" — with no new figures (no MW, efficiency, cost, or firm market-entry date disclosed), so not adopted as a new item.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (Ceres Power, Sunfire — round 2 of the current cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (new cycle 19, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell) and two further Tier 3 sweeps (OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai; Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC) all returned only recirculating background (Ceres' FY2025 final results and Centrica/Delta Electronics partnership, already logged; Sunfire's BASF Schwarzheide SOEC test-facility construction, already logged; the already-logged Doosan/Reverion $76.7–78M stack-supply agreement; Watt Fuel Cell's residential WATT HOME rollout and a DoW Tradewinds \"assessed awardable\" listing, both outside the data-center/benchmark scope) — no new item for any company.",
+          "text": "Today's Tier 2 dedicated rotation (round 3: Kyocera, Aisin) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 19, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell; Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC/Delta Electronics/Shell) all returned only recirculating background — a direct-fetch check of a \"Doosan launches 50MW SOFC factory\" gasworld item confirmed it is a 2024/2025-vintage story (Jeollabuk-do, South Korea; first sales expected \"before end of 2025\"), not new; Fraunhofer IKTS's electrolysis-platform prize item is dated June 2026, outside the lookback window; Kyocera and Aisin searches surfaced only pre-2026 technical/strategy background. No new item for any company. A recirculating \"DynElectro 25,000-hour SOEC stack test, 0.05%/1000h degradation\" claim surfaced again (under a SolydEra/DynElectro query); it still has no traceable primary source beyond bare LinkedIn profile artifacts and remains not adopted, consistent with all prior entries since Nov 21.",
           "url": "",
           "sources": []
         }
@@ -44,17 +44,17 @@
           "sources": []
         },
         {
-          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW confirmed, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected, 10-year partnership); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase/\"Project Starmind,\" TX (4.3 GW filed in a TCEQ air permit; local tax incentives approved Dec 9, 2026; fuel-cell air permit still under review).",
+          "text": "Bloom Energy — deployed / signed orders: the sector's largest named AI-data-center SOFC book. Oracle/Project Jupiter (~2.45–2.8 GW confirmed, New Mexico, air-quality permit hearing still unscheduled); NTT DATA (900 MW agreement, shipments from 2027); AEP/Google Cheyenne, WY (702 MW); Equinix (100+ MW connected, 10-year partnership); Nebius Vineland, NJ (first power block ready, MW undisclosed); Brookfield ($25B fuel-cell-as-a-service framework); SpaceX Starbase/\"Project Starmind,\" TX (4.3 GW filed in a TCEQ air permit; local tax incentives approved Dec 9, 2026; fuel-cell air permit still under review, separate from an active ~748 MW gas-plant TCEQ registration at the same site).",
           "url": "",
           "sources": []
         },
         {
-          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, with a first named-scale data-center reservation: 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (8.75 MW of a 30 MW Phase 0 delivered) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production; still no named deployed (operating) data-center site; FY2027 adjusted-EBITDA profitability target withdrawn (Dec 17–19).",
+          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, with a first named-scale data-center reservation: 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (8.75 MW of a 30 MW Phase 0 delivered) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production, 500 MW/yr target maintained for June 2028; $4.03B total backlog / $2.85B awarded capacity / >15 GW sales-proposal pipeline (see Top Signal); still no named deployed (operating) data-center site; FY2027 adjusted-EBITDA profitability target withdrawn (Dec 17–19).",
           "url": "",
           "sources": []
         },
         {
-          "text": "Doosan Fuel Cell / HyAxiom — pipeline: large-scale SOFC stack-supply agreement with Reverion (~$76.7–78M); no named data-center customer of its own disclosed.",
+          "text": "Doosan Fuel Cell / HyAxiom — pipeline: large-scale SOFC stack-supply agreement with Reverion (~$76.7–78M); a 50 MW SOFC factory in Jeollabuk-do, South Korea (2024/2025-vintage, confirmed not new today); no named data-center customer of its own disclosed.",
           "url": "",
           "sources": []
         },
@@ -80,16 +80,6 @@
         },
         {
           "text": "Petra Power — pre-commercial, no named customer: US, DoD-funded SOFC developer explicitly positioning for data-center power.",
-          "url": "",
-          "sources": []
-        }
-      ]
-    },
-    {
-      "title": "Regulations & Policy",
-      "items": [
-        {
-          "text": "Germany — EEG-Novelle/Netzanschlusspaket passed by the Bundesrat without mediation (Dec 18, 2026):* see Top Signal #1 for the full account. Net effect for SOFC: the behind-the-meter/islanded case remains unaffected; the grid-parallel case now has a settled (not merely proposed) regional feed-in-cap regime, with only the EU state-aid clearance timing (expiring Dec 31, 2026) still outstanding. Separately, the US FERC large-load/co-location compliance-filing comment schedule (PJM, MISO, CAISO, NYISO, SPP, ISO-NE) continues to run through Jan 15, 2027 with no new ruling today.",
           "url": "",
           "sources": []
         }
