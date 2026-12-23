@@ -1,17 +1,11 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "topSignals": [
     {
-      "title": "FuelCell Energy's Dec 17 Q4/FY2026 release yields further detail not previously captured here: $4.03B total backlog ($2.85B of it \"awarded capacity\"), $719.1M cash on hand, and a stated sales-proposal pipeline above 15 GW — alongside the FY2027 adjusted-EBITDA guidance withdrawal already logged Dec 20.",
-      "text": "A direct-fetch follow-up on the Dec 17, 2026 release shows GAAP net loss to common stockholders of $49.2M (adjusted net loss $46.8M), adjusted EPS loss of $0.58 vs. a $(0.28) consensus (an 87% miss), gross loss of $26.4M, committed backlog of $1.18B, and shares down 6.54% on the day. So what for INOCEL: the scale gap between \"awarded capacity backlog\" ($2.85B / implicitly hundreds of MW) and actual installed/operating capacity remains the central data point for calibrating how much of FuelCell Energy's pipeline becomes real, cash-generating MW on INOCEL's own commercialization-timeline assumptions — a >15 GW sales-proposal figure against a 100 MW/yr (Torrington) production rate is a very wide funnel. Stocktwits | finviz/Earnings Whispers",
-      "url": "https://stocktwits.com/news-articles/markets/equity/fcel-stock-drops-after-cfo-declines-to-reaffirm-fiscal-2027-target-for-positive-adjusted-ebitda/cNdc8jfRa2r",
-      "n": 1
-    },
-    {
-      "title": "A comprehensively quiet day: Elcogen 50 days quiet, Topsoe 3 days quiet, and no new item anywhere else in today's sweep.",
-      "text": "Dedicated English- and German-language searches for both Tier 1 stacks, today's Tier 2 dedicated rotation (round 3: Kyocera, Aisin) and sweep, the Tier 3 dedicated rotation (cycle 19, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, competing-power, market/financials, and research/IP and scientific-paper checks all returned only recirculating or already-logged background. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "title": "A fifth comprehensively quiet day in a row: Elcogen now 51 days quiet, Topsoe 4 days quiet, and no item anywhere in today's sweep cleared the bar.",
+      "text": "Dedicated English- and German-language searches for both Tier 1 priority stacks, today's Tier 2 dedicated rotation (round 4, completing the current cycle: SolydEra, Mitsubishi Power) and sweep, the Tier 3 dedicated rotation (cycle 19, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, FERC and German-regulation, competing-power, market/financials, research/IP and scientific-paper checks all returned only recirculating or already-logged background. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
       "url": "https://elcogen.com/category/news/",
-      "n": 2
+      "n": 1
     }
   ],
   "sections": [
@@ -19,17 +13,17 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 50 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the EU Innovation Fund financing, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
+          "text": "Elcogen (priority): 51 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the EU Innovation Fund financing, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 3 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, Dec 14, 2026). A Dec 16, 2026 Indian Chemical News recap (direct-fetch confirmed) restates the same announcement — \"hibernation plan on hold,\" stack tests showing \"highly competitive\" fuel-cell performance with \"low degradation and leading power density,\" factory ramping \"toward commercial-scale capacity\" — with no new figures (no MW, efficiency, cost, or firm market-entry date disclosed), so not adopted as a new item.",
+          "text": "Topsoe (priority): 4 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, Dec 14, 2026). A resurfaced Danish-press recap (ing.dk, Dec 15, 2026) restates the same announcement with no new figures, so not adopted as a new item.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (round 3: Kyocera, Aisin) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 19, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell; Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC/Delta Electronics/Shell) all returned only recirculating background — a direct-fetch check of a \"Doosan launches 50MW SOFC factory\" gasworld item confirmed it is a 2024/2025-vintage story (Jeollabuk-do, South Korea; first sales expected \"before end of 2025\"), not new; Fraunhofer IKTS's electrolysis-platform prize item is dated June 2026, outside the lookback window; Kyocera and Aisin searches surfaced only pre-2026 technical/strategy background. No new item for any company. A recirculating \"DynElectro 25,000-hour SOEC stack test, 0.05%/1000h degradation\" claim surfaced again (under a SolydEra/DynElectro query); it still has no traceable primary source beyond bare LinkedIn profile artifacts and remains not adopted, consistent with all prior entries since Nov 21.",
+          "text": "Today's Tier 2 dedicated rotation (SolydEra, Mitsubishi Power — round 4, completing the current 8-company cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 19, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) all returned only recirculating background (SolydEra's Hannover Messe PMX platform and DynElectro 1 MW electrolyser partnership; Mitsubishi Power's 2024-vintage Takasago SOEC test-module results; Delta Electronics' already-logged Centrica off-grid data-center partnership and MODEC/Eld Energy maritime SOFC collaboration, both outside today's new-item bar; the already-logged Doosan/Reverion $76.7–78M stack-supply agreement; Ceres/Weichai manufacturing-licence coverage and the 2019-vintage Miura/Ceres 4.2 kW CHP item) — no new item for any company. A recirculating \"DynElectro 25,000-hour SOEC stack test, 0.05%/1000h degradation\" claim surfaced again with no traceable primary source beyond bare LinkedIn profile artifacts and remains not adopted, consistent with all prior entries since Nov 21.",
           "url": "",
           "sources": []
         }
@@ -49,12 +43,12 @@
           "sources": []
         },
         {
-          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, with a first named-scale data-center reservation: 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (8.75 MW of a 30 MW Phase 0 delivered) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production, 500 MW/yr target maintained for June 2028; $4.03B total backlog / $2.85B awarded capacity / >15 GW sales-proposal pipeline (see Top Signal); still no named deployed (operating) data-center site; FY2027 adjusted-EBITDA profitability target withdrawn (Dec 17–19).",
+          "text": "FuelCell Energy (incl. HyAxiom-branded products) — pipeline, with a first named-scale data-center reservation: 75 MW Texas Capacity Reservation Agreement (six 12.5 MW units, Dec 2026); DOE-backed \"StabilityMax\" AI-data-center fuel-cell testbed (Danbury, CT, with Argonne National Laboratory); ~380 MW Fit Energy supply agreement (8.75 MW of a 30 MW Phase 0 delivered) and 450 MW SDCL collaboration; Torrington plant at 100 MW/yr annualized production, 500 MW/yr target maintained for June 2028; $4.03B total backlog / $2.85B awarded capacity / >15 GW sales-proposal pipeline; still no named deployed (operating) data-center site; FY2027 adjusted-EBITDA profitability target withdrawn (Dec 17–19).",
           "url": "",
           "sources": []
         },
         {
-          "text": "Doosan Fuel Cell / HyAxiom — pipeline: large-scale SOFC stack-supply agreement with Reverion (~$76.7–78M); a 50 MW SOFC factory in Jeollabuk-do, South Korea (2024/2025-vintage, confirmed not new today); no named data-center customer of its own disclosed.",
+          "text": "Doosan Fuel Cell / HyAxiom — pipeline: large-scale SOFC stack-supply agreement with Reverion (~$76.7–78M); a 50 MW SOFC factory in Jeollabuk-do, South Korea (2024/2025-vintage); no named data-center customer of its own disclosed.",
           "url": "",
           "sources": []
         },
