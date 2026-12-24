@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "topSignals": [
     {
-      "title": "A fifth comprehensively quiet day in a row: Elcogen now 51 days quiet, Topsoe 4 days quiet, and no item anywhere in today's sweep cleared the bar.",
-      "text": "Dedicated English- and German-language searches for both Tier 1 priority stacks, today's Tier 2 dedicated rotation (round 4, completing the current cycle: SolydEra, Mitsubishi Power) and sweep, the Tier 3 dedicated rotation (cycle 19, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, FERC and German-regulation, competing-power, market/financials, research/IP and scientific-paper checks all returned only recirculating or already-logged background. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "title": "Another comprehensively quiet day: Elcogen now 52 days quiet, Topsoe 5 days quiet, and nothing in today's sweep cleared the new-item bar.",
+      "text": "Dedicated English- and German-language searches for both Tier 1 priority stacks, today's Tier 2 dedicated rotation (new cycle, round 1: Bloom Energy, FuelCell Energy) and sweep, the Tier 3 dedicated rotation (cycle 19, round 4, completing the full 20-company roster: Denso, Thermax) and three further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter/Starbase follow-up, FERC and German-regulation, competing-power, market/financials, research/IP and scientific-paper checks all returned only recirculating or already-logged background. Nothing confirmed beat or neared any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
       "url": "https://elcogen.com/category/news/",
       "n": 1
     }
@@ -13,17 +13,17 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 51 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; recirculating results remain the elcoStack E3000 G2 launch, the EU Innovation Fund financing, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
+          "text": "Elcogen (priority): 52 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; a resurfaced 2025-vintage Elcogen/Casale SA green-ammonia MoU and a China Hygreen/Elcogen manufacturing-interest story were both confirmed via direct fetch to be the already-logged Nov 2 item or pre-dated (May 2025), not new. Recirculating results remain the elcoStack E3000 G2 launch, the EU Innovation Fund financing, the Metrosert testing deal, and the China Southern Power Grid/Shanghai Hyenergy collaboration items.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe (priority): 4 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, Dec 14, 2026). A resurfaced Danish-press recap (ing.dk, Dec 15, 2026) restates the same announcement with no new figures, so not adopted as a new item.",
+          "text": "Topsoe (priority): 5 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, Dec 14, 2026). A direct-fetch check of a \"Topsoe raises 2026 outlook despite DKK 4.4bn PtX restructuring bill\" financial item (gasworld.com, cross-checked against topsoe.com's \"Topsoe updates financial outlook for 2026\" release) confirmed it is the company's mid-2026 financial-guidance update — not dated to this lookback window and carrying no SOFC efficiency, degradation, cost, or capacity figure — so not adopted as a new item.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (SolydEra, Mitsubishi Power — round 4, completing the current 8-company cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 19, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) all returned only recirculating background (SolydEra's Hannover Messe PMX platform and DynElectro 1 MW electrolyser partnership; Mitsubishi Power's 2024-vintage Takasago SOEC test-module results; Delta Electronics' already-logged Centrica off-grid data-center partnership and MODEC/Eld Energy maritime SOFC collaboration, both outside today's new-item bar; the already-logged Doosan/Reverion $76.7–78M stack-supply agreement; Ceres/Weichai manufacturing-licence coverage and the 2019-vintage Miura/Ceres 4.2 kW CHP item) — no new item for any company. A recirculating \"DynElectro 25,000-hour SOEC stack test, 0.05%/1000h degradation\" claim surfaced again with no traceable primary source beyond bare LinkedIn profile artifacts and remains not adopted, consistent with all prior entries since Nov 21.",
+          "text": "Today's Tier 2 dedicated rotation (Bloom Energy, FuelCell Energy — new cycle round 1) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 19, round 4, completing the full 20-company roster: Denso, Thermax) and three further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai; Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC/Fraunhofer IKTS-Kerafol) all returned only recirculating background (a 2024-vintage JERA/Denso SOEC hydrogen-production demonstration; Thermax's 2024 Ceres SOEC manufacturing tie-up; the already-logged Doosan/Reverion $76.7–78M stack-supply agreement and 2024/2025-vintage 50 MW Jeollabuk-do factory; Ceres/Weichai manufacturing-licence coverage and the 2019-vintage Miura/Ceres 4.2 kW CHP item; decade-old Fraunhofer IKTS/Plansee/Convion Hannover Fair background) — no new item for any company.",
           "url": "",
           "sources": []
         }
