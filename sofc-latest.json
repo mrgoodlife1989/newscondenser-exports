@@ -1,6 +1,13 @@
 {
   "date": "2026-12-27",
-  "topSignals": [],
+  "topSignals": [
+    {
+      "title": "Correction: Delta Electronics' Great Taipei Gas Corp order is 550 kW, not 55 kW.",
+      "text": "Re-checking the original Oct 15, 2026 Taipei Times source (quoting Delta's hydrogen-energy GM Charles Tsai) confirms the SOFC order is 550 kW — ten times the 55 kW figure previously logged in this monitor's Dec 7, 2026 entry. Trial production is still targeted for end-2026, volume shipments for 2027, and a separate 5 MW SOFC system enters trial production at Tainan Plant 2 by end-2026, with mass production planned for 2028 at Delta's Guanyin (Taoyuan) plant. Taipei Times",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/10/15/2003865972",
+      "n": 1
+    }
+  ],
   "sections": [
     {
       "title": "Stack & Cell Technology",
