@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "topSignals": [
     {
-      "title": "FERC issues a rehearing order clarifying PJM's \"Co-Located Load\" tariff rules — relevant to SOFC self-supply/behind-the-meter business models.",
-      "text": "On Dec 17, 2026 FERC ruled on rehearing in Docket EL25-49-003 et al., keeping PJM's Co-Located Load definition tied to the physical \"Point of Interconnection\" (rejecting PJM's narrower \"Point of Change in Ownership\" wording), accepting PJM's Third Compliance Filing (effective April 16, 2026, extending the Interim NITS/Firm Contract Demand/Non-Firm Contract Demand services to behind-the-meter-generation load), and denying the transmission owners', Exelon's, FirstEnergy's and Constellation's rehearing requests. So what for INOCEL: this is the rulebook a co-located, on-site SOFC installation at a PJM-footprint data center would have to fit into — the broader the Point-of-Interconnection definition, the more BTMG/self-supply arrangements (including fuel-cell-fed load) can qualify for the lighter-weight interim transmission services rather than full network upgrades, a direct input to the avoided-T&D-cost term in the LCOE model. FERC order",
-      "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+      "title": "A ninth day without a confirmed new benchmark item: Elcogen now 58 days quiet, Topsoe 11 days quiet, and nothing in today's full sweep beat or neared any row in SOFC_Benchmark_Records.md.",
+      "text": "Dedicated English- and German-language searches for both Tier 1 priority stacks (cross-checked by direct fetch of elcogen.com/category/news and topsoe.com/press-releases), today's Tier 2 dedicated rotation (round 3: Kyocera, Aisin) and sweep, the Tier 3 dedicated rotation (cycle 21, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and three further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), a dedicated Equinix/Digital Realty fuel-cell sweep, a Project Jupiter follow-up, FERC/German EEG-2027/EU state-aid, competing-power, market/financials, and research/IP and scientific-paper checks all returned only recirculating or already-logged background. Elcogen News | Topsoe press releases",
+      "url": "https://elcogen.com/category/news/",
       "n": 1
     }
   ],
@@ -13,17 +13,17 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen: No new item found today; status unchanged, 57 days quiet (since the Nov 2 Hygreen Energy MoU).",
+          "text": "Elcogen (priority): 58 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources; a direct-fetch check of Elcogen's own news archive confirms Nov 2 remains the latest dated item.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Topsoe: No new item found today; status unchanged, 10 days quiet (since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story, company announcement no. 13/2026, dated Dec 14, 2026); a direct-fetch check of topsoe.com/press-releases confirms its newest item is still the Nov 25 sustainability-ranking mention, non-solid-oxide.",
+          "text": "Topsoe (priority): 11 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, dated Dec 14, 2026). No new item found today; a direct-fetch check of topsoe.com/press-releases confirms its newest item is still the Nov 25 sustainability-ranking mention, non-solid-oxide.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (Ceres Power, Sunfire) and sweep, plus the Tier 3 dedicated rotation (new cycle, round 1: Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant, Watt Fuel Cell) and two further Tier 3 sweeps (Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) found only recirculating background — no new item for any company.",
+          "text": "Today's Tier 2 dedicated rotation (Kyocera, Aisin — round 3) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 21, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and three further Tier 3 sweeps (Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC; Delta Electronics/Shell/Denso/Thermax; Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell) all returned only recirculating background (Kyocera's institutional-cogeneration SOFC and Utility Global/H2Gen history; Aisin's e-powertrain/SOFC strategy retrospectives; Nexceris' $60M SOEC scale-up deal; Weichai/Ceres manufacturing-licence coverage; Fraunhofer IKTS' electrolysis-platform background; the already-logged Doosan/Reverion $76.7-78M stack-supply agreement and SK ecoplant's localization program; Delta Electronics' already-corrected 550 kW Great Taipei Gas Corp order and Centrica/MODEC partnerships) — no new item for any company. A recirculating PowerCell/ECL \"300 MW hydrogen MoU for AI data centers\" item was checked and confirmed PEM, not SOFC, and dated July 2026 — not adopted, consistent with prior PEM exclusions.",
           "url": "",
           "sources": []
         }
