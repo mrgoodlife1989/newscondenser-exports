@@ -1,23 +1,11 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "topSignals": [
     {
-      "title": "[NEW BENCHMARK] Stack degradation: SolydEra/DynElectro SOEC stack 0.05%/1000h stabilized (prev. 0.2%/1000h, EPFL lab)",
-      "text": "— A peer-reviewed paper finally surfaces the primary source behind the long-unconfirmed \"DynElectro 25,000-hour SOEC test\" claim this monitor has flagged as untraceable since Nov 21. DTU Energy (Technical University of Denmark) co-authored and independently verified the result: Bilalis et al., \"Record stack durability in industrial solid oxide steam electrolysis through operational control,\" Nature Communications (2026), DOI: 10.1038/s41467-026-78001-1. An industrial 70-cell SolydEra solid oxide stack, run in electrolysis (SOEC) mode at 750°C/−0.5 A/cm² using DynElectro's patented AC:DC operational-control method, ran 25,000+ hours (~2.9 years) with 0.05%/1000h degradation during the stabilized operating phase (the final 22,000 hours); the whole-test average, including start-up and DC-only periods, was 0.23%/1000h. DTU Energy performed the impedance analysis and post-mortem microstructural characterization. So what for INOCEL: this is SOEC-mode degradation, not SOFC (fuel-cell) mode, so it is not a direct substitute for the register's SOFC degradation figure — but it is the most rigorously verified (peer-reviewed + independent post-mortem) solid-oxide-cell durability result logged in this register to date, on a commercial (SolydEra) stack rather than a lab curiosity, and it supports a longer achievable stack-life assumption for solid-oxide platforms generally in the LCOE model's replacement-interval sensitivity. Honesty check: this is a verified field/lab hybrid result (controlled test facility, not a commercial deployment), SOEC not SOFC, and the headline 0.05% figure applies only to the stabilized sub-period — the conservative whole-test average (0.23%/1000h) is roughly in line with, not dramatically better than, the existing 0.2%/1000h EPFL SOFC-mode figure. Nature Communications | Hydrogen Central",
-      "url": "https://doi.org/10.1038/s41467-026-78001-1",
+      "title": "Germany's EEG 2027 state-aid gap has now begun (Jan 1, 2027), still unresolved.",
+      "text": "The EU's prior state-aid approval for Germany's renewable-support rules (feed-in tariffs, 20-50kW market-value pass-through, >200kW refinancing contribution — EEG 2027 Section 104) expired Dec 31, 2026. Today's German-language search found no announcement that the European Commission has issued a replacement clearance, meaning the funding gap industry groups (BDEW, BSW-Solar) warned of — newly connected small plants left without a feed-in payment — is now live rather than merely pending. No fuel-cell-specific provision is affected directly, but this is the regulatory backdrop against which any German SOFC/CHP subsidy positioning for INOCEL's market must be read. zfk.de | topagrar.com | cleanthinking.de",
+      "url": "https://www.zfk.de/energie/erneuerbare/eeg-haengepartie-eu-genehmigung-solarbesitzer-verguetung",
       "n": 1
-    },
-    {
-      "title": "Independently verified (not just vendor-claimed) SOEC system efficiency: 86% LHV / 38.6 kWh/kg H2, DynElectro/SolydEra, Húsavík, Iceland.",
-      "text": "A second DynElectro/SolydEra item, separate from the degradation test above: a 250 kW \"Dynamic Electrolyser Unit\" using 10 SolydEra G8X stacks at Syntholene Energy Corp's Iceland site was reviewed by Prof. Nigel Brandon (Imperial College London) over ~2,520 hours of operating data, commissioned by the site owner. So what for INOCEL: at 38.6 kWh/kg H2 this does not beat the register's current-best SOEC-efficiency row (33 kWh/kg H2, Elcogen — an unverified EFCF 2026 vendor claim), but it is the best independently reviewed system-level SOEC efficiency figure on file, a useful data-quality benchmark distinct from vendor marketing numbers when assessing which competitor figures to trust in the LCOE model. The reviewer was commissioned by the site owner (Syntholene), so independent of DynElectro/SolydEra but not fully arm's-length. Hydrogen Central",
-      "url": "https://hydrogen-central.com/dynelectros-soec-unit-in-iceland-delivers-86-lhv-electrical-efficiency-at-system-level-with-no-stack-degradation-measurable-3rd-party-review-confirms/",
-      "n": 2
-    },
-    {
-      "title": "A tenth day without a confirmed new Tier-1 item, and today is the actual Dec 31, 2026 expiry date of the EU state-aid clearance for Germany's EEG 2027 funding provisions — still unresolved.",
-      "text": "Elcogen is now 59 days quiet (since the Nov 2 Hygreen Energy MoU) and Topsoe 12 days quiet (since the Dec 14, 2026 Herning hibernation-hold announcement). Today's German-language sweep found no announcement that the European Commission has ruled on the EEG 2027 Section 104 state-aid reservation before its prior approval's Dec 31, 2026 expiry — meaning the gap BDEW warned of (new small PV/plants left without a feed-in payment) begins tomorrow absent a last-minute decision. aktiencheck.de | Elcogen News | Topsoe press releases",
-      "url": "https://aktiencheck.de/artikel/eeg-2027-acht-tage-bis-zum-auslaufen-der-eu-genehmigung-droht-solar-und",
-      "n": 3
     }
   ],
   "sections": [
@@ -25,7 +13,7 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): 59 days quiet (since the Nov 2 Hygreen Energy MoU). No new item found today in English or German sources. Elcogen News",
+          "text": "Elcogen (priority): No new item found today in English or German sources. 60 days quiet since the Nov 2, 2026 Hygreen Energy MoU. Elcogen News",
           "url": "https://elcogen.com/category/news/",
           "sources": [
             {
@@ -35,7 +23,7 @@
           ]
         },
         {
-          "text": "Topsoe (priority): 12 days quiet since the Dec 19-adopted Herning hibernation-on-hold/SOFC-market-entry story (company announcement no. 13/2026, Dec 14, 2026). No new item found today; a resurfacing \"Topsoe raises 2026 outlook\" item and the \"SOEC commercialization pathway\" guidance release remain already-logged, pre-dated background. Topsoe press releases",
+          "text": "Topsoe (priority): No new item found today. 18 days quiet since the Dec 14, 2026 Herning hibernation-hold/SOFC-market-entry announcement (company announcement no. 13/2026) — note: this corrects a day-count inconsistency carried in the Dec 30-31 entries, which understated the gap; 18 days is the count measured directly from the Dec 14 announcement date. Topsoe press releases",
           "url": "https://www.topsoe.com/press-releases",
           "sources": [
             {
@@ -45,12 +33,12 @@
           ]
         },
         {
-          "text": "SolydEra (Tier 2): See Top Signals #1-2 above — not a SolydEra-issued announcement, but SolydEra's commercial SOEC stacks are the hardware underlying both the DynElectro degradation and efficiency results published/surfaced today.",
+          "text": "Today's Tier 2 checks — new-cycle dedicated rotation round 1 (Bloom Energy, FuelCell Energy) plus the standing sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra) — found no new item for any of the five; results were recirculating earnings, stock-move, and backlog coverage already logged in this monitor.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Today's Tier 2 dedicated rotation (SolydEra, Mitsubishi Power - round 4, completing the current cycle) and sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra), the Tier 3 dedicated rotation (cycle 21, round 3: Plansee, Huatsing Power, Ningbo SOFCMAN, Chaozhou Three-Circle/CCTC, Delta Electronics, Shell) and two further Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant/Watt Fuel Cell; OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai) found only recirculating background (Mitsubishi Power's Dec 10 Broadwing Energy gas-turbine/carbon-capture release, confirmed not SOFC/SOEC-related; Ceres Power's European SOFC manufacturing-licence and FY2025 results coverage; the already-logged Doosan/Reverion $76.7-78M stack-supply agreement and SK ecoplant's localization program; Delta Electronics' already-corrected 550 kW Great Taipei Gas Corp order and Centrica off-grid partnership; Shell/Ceres SOEC demonstrator history) - no new item for any of these companies.",
+          "text": "Tier 3 dedicated rotation (Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant) plus two Tier 3 sweeps (OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai; Delta Electronics/Shell/Denso/Thermax) and a Fraunhofer IKTS/Kerafol/Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle(CCTC) sweep found no new item for any company checked.",
           "url": "",
           "sources": []
         }
