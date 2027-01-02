@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "topSignals": [
     {
-      "title": "Germany's EEG 2027 state-aid gap has now begun (Jan 1, 2027), still unresolved.",
-      "text": "The EU's prior state-aid approval for Germany's renewable-support rules (feed-in tariffs, 20-50kW market-value pass-through, >200kW refinancing contribution — EEG 2027 Section 104) expired Dec 31, 2026. Today's German-language search found no announcement that the European Commission has issued a replacement clearance, meaning the funding gap industry groups (BDEW, BSW-Solar) warned of — newly connected small plants left without a feed-in payment — is now live rather than merely pending. No fuel-cell-specific provision is affected directly, but this is the regulatory backdrop against which any German SOFC/CHP subsidy positioning for INOCEL's market must be read. zfk.de | topagrar.com | cleanthinking.de",
-      "url": "https://www.zfk.de/energie/erneuerbare/eeg-haengepartie-eu-genehmigung-solarbesitzer-verguetung",
+      "title": "Eleventh consecutive day without a confirmed new SOFC/SOEC item on the core benchmark front, and the Germany EEG 2027 state-aid gap enters its second day live with still no EU replacement clearance.",
+      "text": "Dedicated English- and German-language searches for Elcogen and Topsoe, today's Tier 2 dedicated rotation (round 2: Ceres Power, Sunfire) and sweep, the Tier 3 dedicated rotation (cycle 22, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) and two further Tier 3 sweeps, plus AI-datacenter/hyperscaler (English and German), Equinix/Digital Realty, a Project Jupiter follow-up, a German-language EEG 2027/EU state-aid sweep, competing-power, market/financials, and research/IP and scientific-paper checks all returned only recirculating or already-logged background; nothing beat or neared (within ~5%) any row in SOFC_Benchmark_Records.md. Elcogen News | Topsoe press releases",
+      "url": "https://elcogen.com/category/news/",
       "n": 1
     }
   ],
@@ -13,7 +13,7 @@
       "title": "Stack & Cell Technology",
       "items": [
         {
-          "text": "Elcogen (priority): No new item found today in English or German sources. 60 days quiet since the Nov 2, 2026 Hygreen Energy MoU. Elcogen News",
+          "text": "Elcogen (priority): No new item found today in English or German sources. 61 days quiet since the Nov 2, 2026 Hygreen Energy MoU. Elcogen News",
           "url": "https://elcogen.com/category/news/",
           "sources": [
             {
@@ -23,7 +23,7 @@
           ]
         },
         {
-          "text": "Topsoe (priority): No new item found today. 18 days quiet since the Dec 14, 2026 Herning hibernation-hold/SOFC-market-entry announcement (company announcement no. 13/2026) — note: this corrects a day-count inconsistency carried in the Dec 30-31 entries, which understated the gap; 18 days is the count measured directly from the Dec 14 announcement date. Topsoe press releases",
+          "text": "Topsoe (priority): No new item found today. 19 days quiet since the Dec 14, 2026 Herning hibernation-hold/SOFC-market-entry announcement (company announcement no. 13/2026). Topsoe press releases",
           "url": "https://www.topsoe.com/press-releases",
           "sources": [
             {
@@ -33,12 +33,12 @@
           ]
         },
         {
-          "text": "Today's Tier 2 checks — new-cycle dedicated rotation round 1 (Bloom Energy, FuelCell Energy) plus the standing sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra) — found no new item for any of the five; results were recirculating earnings, stock-move, and backlog coverage already logged in this monitor.",
+          "text": "Today's Tier 2 checks — dedicated rotation round 2 (Ceres Power, Sunfire) plus the standing sweep (Bloom Energy/FuelCell Energy/Ceres Power/Sunfire/SolydEra) — found no new item for any of the five; results were recirculating manufacturing-licence, CHP-partnership, and Schwarzheide-SOEC coverage already logged in this monitor.",
           "url": "",
           "sources": []
         },
         {
-          "text": "Tier 3 dedicated rotation (Reverion, Convion, Hexis, Doosan Fuel Cell, SK ecoplant) plus two Tier 3 sweeps (OxEon Energy/Nexceris/Kawasaki Heavy Industries/Miura/Weichai; Delta Electronics/Shell/Denso/Thermax) and a Fraunhofer IKTS/Kerafol/Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle(CCTC) sweep found no new item for any company checked.",
+          "text": "Tier 3 dedicated rotation (cycle 22, round 2: OxEon Energy, Nexceris, Kawasaki Heavy Industries, Miura, Weichai, Fraunhofer IKTS/Kerafol) plus two Tier 3 sweeps (Reverion/Convion/Hexis/Doosan Fuel Cell/SK ecoplant; Plansee/Huatsing Power/Ningbo SOFCMAN/Chaozhou Three-Circle-CCTC/Delta Electronics/Shell) and a Denso/Thermax check found no new item for any company checked.",
           "url": "",
           "sources": []
         }
